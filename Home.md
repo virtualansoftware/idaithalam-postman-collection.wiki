@@ -1,6 +1,6 @@
 # What is Idaithalam: Low code Automation Framework.
 
-Idithalam is Cucumber feature file generation product. 
+Idaithalam is Cucumber feature file generation product. 
 
 As a user: You need to export the POSTMAN Collection and pass to Idaithalam. **NO CODING at all** 
 
