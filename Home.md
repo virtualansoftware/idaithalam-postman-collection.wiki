@@ -7,6 +7,15 @@ As a user: You need to export the POSTMAN Collection and pass to Idaithalam. **N
 Currently It supports generate Feature file for **POSTMAN Collection** and Virtualan Collection and Excel format(Coming Soon). 
 This will Covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as respective domain specific language which helps you to describe API/business behavior without the need to go into detail of implementation. 
 
+### Demo POSTMAN Collection: 
+[https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature)
+
+### Auto Generated Feature file: 
+[https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/src/test/resources/idaithalan.postman_collection.json](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/src/test/resources/idaithalan.postman_collection.json) 
+
+### Demo Code Base:
+[https://github.com/virtualansoftware/idaithalam-contract-testing-demo](https://github.com/virtualansoftware/idaithalam-contract-testing-demo)
+
 ## Used for API testing.
 * Most of the common use case, You can execute as Regression test suite for the test case executed manually via POSTMAN.
 * Run the testcase via POSTMAN and store the response as Example with response data in the POSTMAN for all the test cases that you had executed. 
