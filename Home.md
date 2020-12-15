@@ -1,11 +1,11 @@
 # What is Idaithalam: Low code Automation Framework.
 
-Idaithalam is Cucumber feature file generation product. 
+Idaithalam is a Cucumber feature file generation product.
 
 As a user: You need to export the POSTMAN Collection and pass to Idaithalam. **NO CODING at all** 
 
-Currently It supports generate Feature file for **POSTMAN Collection** and Virtualan Collection and Excel format(Coming Soon). 
-This will Covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as respective domain specific language which helps you to describe API/business behavior without the need to go into detail of implementation. 
+Currently It supports generate Feature files for **POSTMAN Collection** and Virtualan Collection and Excel format(Coming Soon). 
+This will covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as respective domain specific language which helps you to describe API/business behavior without the need to go into detail of implementation. 
 
 ### Demo POSTMAN Collection: 
 [https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature)
