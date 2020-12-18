@@ -9,11 +9,21 @@ This will covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as r
 
 
 ## Steps to create POSTMAN Collection
-* Most of the common use case, You can execute as Regression test suite for the test case executed manually via POSTMAN.
-* Run the testcase via POSTMAN and store the response as Example in the POSTMAN.
-* Run all the apis via POSTMAN for all the test cases and capture and save the response. 
-* Export all the API request and Response as POSTMAN collection.
-* POSTMAN Collection can be passed as Input as Idaithalam.
+* Create a collection
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/create%20collection.png)
+* Under the created collection, create a API request
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/request%20creation.png)
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save%20creation.png)
+* Add the GET URL for the API testing
+* After providing the input information for the API, run the API by clicking 'SEND'
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/runapirequest.png)
+* Save the API request via 'save example' in the postman
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save_example.png)
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save.png)
+* Repeat the above steps to create all the API request
+* Export the created API request/response as Postman collection
+![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/export.png)
+
 
 ### Demo POSTMAN Collection: 
 [https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature)
