@@ -1,4 +1,4 @@
-# What is Idaithalam: Low code Automation Framework.
+# What is Idaithalam:
 
 Idaithalam is a Cucumber feature file generation product.
 
