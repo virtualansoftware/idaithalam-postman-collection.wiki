@@ -10,18 +10,33 @@ This will covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as r
 
 ## Steps to create POSTMAN Collection
 * Create a collection
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/create%20collection.png)
+
 * Under the created collection, create a API request
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/request%20creation.png)
+
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save%20creation.png)
+
 * Add the GET URL for the API testing
+
 * After providing the input information for the API, run the API by clicking 'SEND'
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/runapirequest.png)
-* Save the API request via 'save example' in the postman
+
+* Once the API response is received, Save the API request via 'save example' in the postman
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save_example.png)
+
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/save.png)
+
 * Repeat the above steps to create all the API request
+
 * Export the created API request/response as Postman collection
+
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/export.png)
 
 
