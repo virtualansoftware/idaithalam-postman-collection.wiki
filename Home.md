@@ -56,8 +56,10 @@ This will covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as r
 ```
 service.api=https://live.virtualandemo.com              # Service Endpoint URL
 virtualan.data.load=idaithalan.postman_collection.json  # Collection file should be in CLASSPATH. added POSTMAN Collection  
+virtualan.data.heading=Pet API testing                  # Collection file should be in CLASSPATH. added POSTMAN Collection  
 virtualan.data.type=POSTMAN                             # Collection Type.  POSTMAN, VIRTUALAN, EXCEL
 
+Multiple collection can be passed as ";" separated values for virtualan.data.load and virtualan.data.heading
 ```
 2.  "conf" directory: 
 
