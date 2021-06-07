@@ -40,10 +40,10 @@ This will covert REST APIs based on POST, GET, PUT, DELETE and PATCH action as r
 ![](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/images/export.png)
 
 
-### Demo POSTMAN Collection: 
+### Auto Generated Feature file: 
 [https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/conf/virtualan-contract.feature)
 
-### Auto Generated Feature file: 
+### Demo POSTMAN Collection: 
 [https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/src/test/resources/idaithalan.postman_collection.json](https://github.com/virtualansoftware/idaithalam-contract-testing-demo/blob/master/src/test/resources/idaithalan.postman_collection.json) 
 
 ### Demo Code Base:
